@@ -1,0 +1,841 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark" class="no-js">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Roshen Geo Philip – first-year M.Tech student at Cochin University of Science and Technology.">
+  <title>Roshen Geo Philip | Portfolio</title>
+
+  <!-- Google Fonts (optional – the site falls back to system fonts when offline) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+
+  <!-- Main stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Skip link: lets keyboard users jump straight to the content -->
+  <a class="skip-link" href="#home">Skip to content</a>
+
+  <!-- =====================================================
+       NAVIGATION BAR
+       ===================================================== -->
+  <header class="navbar" id="navbar">
+    <nav class="container nav-inner" aria-label="Main navigation">
+      <!-- Logo: change the initials and name here -->
+      <a href="#home" class="logo" aria-label="Roshen Geo Philip – back to top">
+        <span class="logo-mark">RG</span>
+        <span class="logo-text">Roshen<span class="accent">.</span></span>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#achievements" class="nav-link">Achievements</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#certifications" class="nav-link">Certifications</a></li>
+        <li><a href="#activities" class="nav-link">Activities</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <!-- Dark / light mode toggle -->
+        <button class="icon-btn" id="themeToggle" aria-label="Switch to light mode" title="Toggle theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        </button>
+
+        <!-- Hamburger (only visible on small screens) -->
+        <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- =====================================================
+         HERO SECTION
+         ===================================================== -->
+    <section class="hero" id="home">
+      <!-- Floating programming symbols in the background (decorative) -->
+      <div class="floating-code" aria-hidden="true">
+        <span style="--x:8%;  --y:18%; --d:0s">{ }</span>
+        <span style="--x:85%; --y:14%; --d:1.5s">&lt;/&gt;</span>
+        <span style="--x:72%; --y:78%; --d:3s">01</span>
+        <span style="--x:14%; --y:76%; --d:2s">def()</span>
+        <span style="--x:48%; --y:8%;  --d:4s">=&gt;</span>
+        <span style="--x:92%; --y:50%; --d:2.5s">[ ]</span>
+        <span style="--x:4%;  --y:46%; --d:3.5s">#</span>
+      </div>
+      <div class="hero-glow" aria-hidden="true"></div>
+
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <p class="eyebrow"><span class="pulse-dot"></span> Open to internships &amp; collaborations</p>
+          <h1 class="hero-title">Hi, I'm <span class="gradient-text">Roshen Geo Philip</span></h1>
+
+          <!-- Typing animation: the words are set in js/script.js (typingWords) -->
+          <p class="typing-line" aria-live="polite">
+            <span class="mono">&gt;</span> <span id="typingText"></span><span class="cursor" aria-hidden="true">|</span>
+          </p>
+
+          <p class="hero-role">
+            <strong>M.Tech · 1st Year</strong><span class="sep">|</span>Cochin University of Science and Technology
+          </p>
+
+          <p class="hero-intro">
+            An enthusiastic first-year M.Tech student passionate about computer science, programming,
+            emerging technologies, problem-solving, and developing innovative digital solutions.
+            Eager to deepen technical knowledge, explore new technologies, and gain practical
+            experience through projects and continuous learning.
+          </p>
+
+          <div class="hero-buttons">
+            <a href="#projects" class="btn btn-primary">View My Projects</a>
+            <!-- Put your resume PDF inside the project folder and name it resume.pdf -->
+            <a href="resume.pdf" class="btn btn-outline" download>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M5 21h14"/></svg>
+              Download Resume
+            </a>
+          </div>
+
+          <div class="social-links">
+            <!-- Replace your-username with your real GitHub / LinkedIn usernames -->
+            <a href="https://github.com/your-username" target="_blank" rel="noopener" class="social-link" aria-label="GitHub profile">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.3-3.4-1.3-.5-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.5 2.3 1.1 2.9.8.1-.6.4-1.1.6-1.3-2.2-.3-4.6-1.1-4.6-5 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.8 1a9.6 9.6 0 0 1 5 0c1.9-1.3 2.8-1 2.8-1 .5 1.4.2 2.4.1 2.7.6.7 1 1.6 1 2.7 0 3.9-2.3 4.7-4.6 5 .4.3.7.9.7 1.9v2.8c0 .3.2.6.7.5A10 10 0 0 0 12 2z"/></svg>
+            </a>
+            <a href="https://www.linkedin.com/in/your-username" target="_blank" rel="noopener" class="social-link" aria-label="LinkedIn profile">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.2c0-1.2 0-2.9-1.8-2.9s-2 1.4-2 2.8V21h-4z"/></svg>
+            </a>
+            <a href="#contact" class="social-link" aria-label="Go to contact section">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Profile photo -->
+        <div class="hero-visual">
+          <div class="profile-ring">
+            <div class="profile-photo">
+              <!-- To add your photo: save it as images/profile.jpg.
+                   Until then the initials below are shown automatically. -->
+              <img src="images/profile.jpg" alt="Photo of Roshen Geo Philip" class="img-with-fallback">
+              <span class="profile-initials" aria-hidden="true">RGP</span>
+            </div>
+            <span class="orbit-chip chip-1">Python</span>
+            <span class="orbit-chip chip-2">AI / ML</span>
+            <span class="orbit-chip chip-3">Web Dev</span>
+          </div>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-hint" aria-label="Scroll to About section"><span></span></a>
+    </section>
+
+    <!-- =====================================================
+         ABOUT ME
+         Edit the paragraphs below to tell your own story.
+         ===================================================== -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-tag">01 · About</p>
+          <h2 class="section-title">A learner first, building every day</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-lead reveal">
+            <p>
+              I'm Roshen, a first-year M.Tech student at Cochin University of Science and Technology.
+              <!-- EDIT: add one or two sentences about your undergraduate background. -->
+              I enjoy turning ideas into working software, and I learn best by building things,
+              breaking them, and figuring out why.
+            </p>
+            <p>
+              Right now I'm strengthening my foundations in algorithms, mathematics for computing,
+              data science, and machine learning, while building small web projects alongside my coursework.
+            </p>
+            <div class="about-highlights">
+              <div><span class="hl-number">1st</span><span class="hl-label">Year, M.Tech</span></div>
+              <div><span class="hl-number" data-count="projects">0</span><span class="hl-label">Projects listed</span></div>
+              <div><span class="hl-number">∞</span><span class="hl-label">Curiosity</span></div>
+            </div>
+          </div>
+
+          <div class="about-cards">
+            <article class="info-card reveal">
+              <span class="info-icon" aria-hidden="true">🎓</span>
+              <h3>Education</h3>
+              <p>Currently pursuing M.Tech at CUSAT. <!-- EDIT --> Previous degree: add your undergraduate course and college here.</p>
+            </article>
+            <article class="info-card reveal">
+              <span class="info-icon" aria-hidden="true">💡</span>
+              <h3>Why computer science</h3>
+              <p><!-- EDIT --> Write what first got you interested – a game you wanted to make, a problem you wanted to solve, a teacher who inspired you.</p>
+            </article>
+            <article class="info-card reveal">
+              <span class="info-icon" aria-hidden="true">⌨️</span>
+              <h3>Programming interests</h3>
+              <p>Web development, Python for data and machine learning, and problem-solving with algorithms.</p>
+            </article>
+            <article class="info-card reveal">
+              <span class="info-icon" aria-hidden="true">🎯</span>
+              <h3>Learning goals</h3>
+              <p>Master data structures and algorithms, build end-to-end ML projects, and contribute to open source.</p>
+            </article>
+            <article class="info-card reveal wide">
+              <span class="info-icon" aria-hidden="true">🚀</span>
+              <h3>Career aspirations</h3>
+              <p><!-- EDIT --> e.g. "To work as a software or ML engineer building tools that solve real problems, and to keep learning through research and teamwork."</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         EDUCATION (timeline)
+         ===================================================== -->
+    <section class="section section-alt" id="education">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-tag">02 · Education</p>
+          <h2 class="section-title">My academic path</h2>
+        </div>
+
+        <ol class="timeline">
+          <li class="timeline-item reveal">
+            <span class="timeline-dot current" aria-hidden="true"></span>
+            <div class="timeline-card">
+              <span class="timeline-date">2026 – 2028 (expected) <!-- EDIT years --></span>
+              <h3>Master of Technology (M.Tech) <!-- EDIT: add your branch --></h3>
+              <p class="timeline-sub">Cochin University of Science and Technology (CUSAT), Kochi</p>
+              <p>Current year: <strong>First Year</strong>. Coursework includes Design and Analysis of Algorithms,
+                Mathematics for Computing, Advances in Data Science, AI &amp; ML, and Quantum Computing.</p>
+              <span class="pill">Currently studying</span>
+            </div>
+          </li>
+          <li class="timeline-item reveal">
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <div class="timeline-card">
+              <span class="timeline-date">Year – Year <!-- EDIT --></span>
+              <h3>Undergraduate degree <!-- EDIT: e.g. BCA / B.Tech / B.Sc --></h3>
+              <p class="timeline-sub">College name, University name <!-- EDIT --></p>
+              <p>Add your result (CGPA / percentage) and one highlight, such as your final-year project.</p>
+            </div>
+          </li>
+          <li class="timeline-item reveal">
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <div class="timeline-card">
+              <span class="timeline-date">Year <!-- EDIT --></span>
+              <h3>Higher Secondary (Class XII)</h3>
+              <p class="timeline-sub">School name, Board <!-- EDIT --></p>
+              <p>Stream and percentage – e.g. "Computer Science stream".</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         TECHNICAL SKILLS
+         HOW TO EDIT: each skill is one <li class="skill">.
+         - Delete the whole <li> for anything you haven't learned yet.
+         - Change data-level (0–100) to set the bar length.
+         - Change the small label (Beginner / Learning / Comfortable).
+         ===================================================== -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-tag">03 · Skills</p>
+          <h2 class="section-title">What I'm learning &amp; using</h2>
+          <p class="section-desc">Honest levels: these bars show where I am today, not where I want to be.</p>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-card reveal">
+            <h3><span class="skill-icon" aria-hidden="true">&lt;/&gt;</span> Programming Languages</h3>
+            <ul class="skill-list">
+              <li class="skill" data-level="65"><span class="skill-name">Python</span><span class="skill-level">Comfortable</span><div class="bar"><span></span></div></li>
+              <li class="skill" data-level="45"><span class="skill-name">C</span><span class="skill-level">Learning</span><div class="bar"><span></span></div></li>
+              <li class="skill" data-level="35"><span class="skill-name">Java</span><span class="skill-level">Beginner</span><div class="bar"><span></span></div></li>
+              <li class="skill" data-level="50"><span class="skill-name">JavaScript</span><span class="skill-level">Learning</span><div class="bar"><span></span></div></li>
+            </ul>
+          </article>
+
+          <article class="skill-card reveal">
+            <h3><span class="skill-icon" aria-hidden="true">◧</span> Web Development</h3>
+            <ul class="skill-list">
+              <li class="skill" data-level="70"><span class="skill-name">HTML</span><span class="skill-level">Comfortable</span><div class="bar"><span></span></div></li>
+              <li class="skill" data-level="60"><span class="skill-name">CSS</span><span class="skill-level">Comfortable</span><div class="bar"><span></span></div></li>
+              <li class="skill" data-level="50"><span class="skill-name">JavaScript (DOM)</span><span class="skill-level">Learning</span><div class="bar"><span></span></div></li>
+            </ul>
+          </article>
+
+          <article class="skill-card reveal">
+            <h3><span class="skill-icon" aria-hidden="true">∑</span> CS Fundamentals</h3>
+            <ul class="skill-list">
+              <li class="skill" data-level="50"><span class="skill-name">Data Structures &amp; Algorithms</span><span class="skill-level">Learning</span><div class="bar"><span></span></div></li>
+              <li class="skill" data-level="45"><span class="skill-name">Object-Oriented Programming</span><span class="skill-level">Learning</span><div class="bar"><span></span></div></li>
+              <li class="skill" data-level="45"><span class="skill-name">Database Management Systems</span><span class="skill-level">Learning</span><div class="bar"><span></span></div></li>
+              <li class="skill" data-level="35"><span class="skill-name">Computer Networks</span><span class="skill-level">Beginner</span><div class="bar"><span></span></div></li>
+              <li class="skill" data-level="35"><span class="skill-name">Operating Systems</span><span class="skill-level">Beginner</span><div class="bar"><span></span></div></li>
+            </ul>
+          </article>
+
+          <article class="skill-card reveal">
+            <h3><span class="skill-icon" aria-hidden="true">⚙</span> Tools &amp; Platforms</h3>
+            <ul class="skill-tags">
+              <!-- Tag-style skills: just delete a <li> to remove it -->
+              <li>Git</li>
+              <li>GitHub</li>
+              <li>VS Code</li>
+              <li>MySQL</li>
+              <li>Linux basics</li>
+              <li class="tag-learning">Jupyter <small>learning</small></li>
+            </ul>
+            <p class="skill-note">Currently exploring: machine learning with Python.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         ACHIEVEMENTS (featured section)
+         HOW TO EDIT: every card below is a SAMPLE placeholder.
+         Replace the text with a real achievement, or delete the card.
+         - data-category must be one of: academic, programming, project, event, learning, leadership
+         - Remove the <span class="sample-tag"> once the card is real.
+         - To show a proof image, replace the .proof div with:
+           <img class="proof-img" src="images/your-file.jpg" alt="Describe the certificate">
+         ===================================================== -->
+    <section class="section achievements" id="achievements">
+      <div class="achievements-bg" aria-hidden="true"></div>
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-tag">04 · Achievements</p>
+          <h2 class="section-title">Milestones on my journey</h2>
+          <p class="section-desc">
+            Every card here is a <strong>clearly labelled sample</strong>. Replace each one with a genuine
+            achievement and attach proof.
+          </p>
+        </div>
+
+        <!-- Counters are calculated automatically from the cards below -->
+        <div class="achievement-stats reveal">
+          <div class="stat"><span class="stat-num" data-stat="all">0</span><span class="stat-label">Total entries</span></div>
+          <div class="stat"><span class="stat-num" data-stat="academic">0</span><span class="stat-label">Academic</span></div>
+          <div class="stat"><span class="stat-num" data-stat="programming">0</span><span class="stat-label">Programming</span></div>
+          <div class="stat"><span class="stat-num" data-stat="event">0</span><span class="stat-label">Tech events</span></div>
+        </div>
+
+        <!-- Filter buttons -->
+        <div class="filter-bar reveal" role="group" aria-label="Filter achievements by category" id="achievementFilters">
+          <button class="filter-btn active" data-filter="all" aria-pressed="true">All</button>
+          <button class="filter-btn" data-filter="academic" aria-pressed="false">Academic</button>
+          <button class="filter-btn" data-filter="programming" aria-pressed="false">Programming</button>
+          <button class="filter-btn" data-filter="project" aria-pressed="false">Projects</button>
+          <button class="filter-btn" data-filter="event" aria-pressed="false">Tech Events</button>
+          <button class="filter-btn" data-filter="learning" aria-pressed="false">Learning</button>
+          <button class="filter-btn" data-filter="leadership" aria-pressed="false">Leadership</button>
+        </div>
+
+        <div class="achievement-grid" id="achievementGrid">
+
+          <!-- 1. Academic -->
+          <article class="achievement-card reveal" data-category="academic">
+            <div class="proof" role="img" aria-label="Placeholder for result or award proof"><span>🏅</span><small>Proof image</small></div>
+            <div class="achievement-body">
+              <div class="achievement-meta"><span class="cat cat-academic">Academic</span><span class="sample-tag">Sample</span></div>
+              <h3>Semester result recognition</h3>
+              <p>Replace with your real result, e.g. "Scored __ SGPA in Semester 1".</p>
+              <div class="achievement-footer"><time>Semester / Year</time><a href="#" class="link-arrow" data-placeholder-link>View proof →</a></div>
+            </div>
+          </article>
+
+          <article class="achievement-card reveal" data-category="academic">
+            <div class="proof" role="img" aria-label="Placeholder for department recognition proof"><span>🎖️</span><small>Proof image</small></div>
+            <div class="achievement-body">
+              <div class="achievement-meta"><span class="cat cat-academic">Academic</span><span class="sample-tag">Sample</span></div>
+              <h3>Subject topper / department recognition</h3>
+              <p>Use only if it really happened – name the subject or the award given.</p>
+              <div class="achievement-footer"><time>Academic year</time><a href="#" class="link-arrow" data-placeholder-link>View proof →</a></div>
+            </div>
+          </article>
+
+          <!-- 2. Programming -->
+          <article class="achievement-card reveal" data-category="programming">
+            <div class="proof" role="img" aria-label="Placeholder for coding profile screenshot"><span>💻</span><small>Profile screenshot</small></div>
+            <div class="achievement-body">
+              <div class="achievement-meta"><span class="cat cat-programming">Programming</span><span class="sample-tag">Sample</span></div>
+              <h3>Problems solved on HackerRank</h3>
+              <p>e.g. "Solved __ problems and earned the __ badge in Python".</p>
+              <div class="achievement-footer"><time>Month Year</time><a href="#" class="link-arrow" data-placeholder-link>Profile →</a></div>
+            </div>
+          </article>
+
+          <article class="achievement-card reveal" data-category="programming">
+            <div class="proof" role="img" aria-label="Placeholder for coding contest proof"><span>⚡</span><small>Contest proof</small></div>
+            <div class="achievement-body">
+              <div class="achievement-meta"><span class="cat cat-programming">Programming</span><span class="sample-tag">Sample</span></div>
+              <h3>Coding competition participation</h3>
+              <p>Name the contest and your real rank or score, or simply "Participated".</p>
+              <div class="achievement-footer"><time>Month Year</time><a href="#" class="link-arrow" data-placeholder-link>Details →</a></div>
+            </div>
+          </article>
+
+          <!-- 3. Project -->
+          <article class="achievement-card reveal" data-category="project">
+            <div class="proof" role="img" aria-label="Placeholder for project screenshot"><span>🌐</span><small>Screenshot</small></div>
+            <div class="achievement-body">
+              <div class="achievement-meta"><span class="cat cat-project">Project</span><span class="sample-tag">Sample</span></div>
+              <h3>Built this personal portfolio website</h3>
+              <p>Designed and coded with HTML, CSS and vanilla JavaScript – responsive with dark/light mode.</p>
+              <div class="achievement-footer"><time>Month Year</time><a href="#projects" class="link-arrow">See project →</a></div>
+            </div>
+          </article>
+
+          <article class="achievement-card reveal" data-category="project">
+            <div class="proof" role="img" aria-label="Placeholder for application screenshot"><span>🗄️</span><small>Screenshot</small></div>
+            <div class="achievement-body">
+              <div class="achievement-meta"><span class="cat cat-project">Project</span><span class="sample-tag">Sample</span></div>
+              <h3>Database-driven mini application</h3>
+              <p>e.g. a student management system using Python and MySQL.</p>
+              <div class="achievement-footer"><time>Month Year</time><a href="#" class="link-arrow" data-placeholder-link>Repository →</a></div>
+            </div>
+          </article>
+
+          <!-- 4. Technical events -->
+          <article class="achievement-card reveal" data-category="event">
+            <div class="proof" role="img" aria-label="Placeholder for hackathon certificate"><span>🏆</span><small>Certificate</small></div>
+            <div class="achievement-body">
+              <div class="achievement-meta"><span class="cat cat-event">Tech Event</span><span class="sample-tag">Sample</span></div>
+              <h3>Hackathon participation</h3>
+              <p>Name the hackathon, your team's project and your role.</p>
+              <div class="achievement-footer"><time>Month Year</time><a href="#" class="link-arrow" data-placeholder-link>Event page →</a></div>
+            </div>
+          </article>
+
+          <article class="achievement-card reveal" data-category="event">
+            <div class="proof" role="img" aria-label="Placeholder for paper presentation certificate"><span>📄</span><small>Certificate</small></div>
+            <div class="achievement-body">
+              <div class="achievement-meta"><span class="cat cat-event">Tech Event</span><span class="sample-tag">Sample</span></div>
+              <h3>Paper / project presentation</h3>
+              <p>Give the paper title and the event or seminar where you presented it.</p>
+              <div class="achievement-footer"><time>Month Year</time><a href="#" class="link-arrow" data-placeholder-link>Details →</a></div>
+            </div>
+          </article>
+
+          <!-- 5. Learning -->
+          <article class="achievement-card reveal" data-category="learning">
+            <div class="proof" role="img" aria-label="Placeholder for course completion certificate"><span>📚</span><small>Certificate</small></div>
+            <div class="achievement-body">
+              <div class="achievement-meta"><span class="cat cat-learning">Learning</span><span class="sample-tag">Sample</span></div>
+              <h3>NPTEL / online course completed</h3>
+              <p>Course name, platform and your score if certified.</p>
+              <div class="achievement-footer"><time>Month Year</time><a href="#certifications" class="link-arrow">Certificates →</a></div>
+            </div>
+          </article>
+
+          <article class="achievement-card reveal" data-category="learning">
+            <div class="proof" role="img" aria-label="Placeholder for learning challenge proof"><span>🔥</span><small>Proof</small></div>
+            <div class="achievement-body">
+              <div class="achievement-meta"><span class="cat cat-learning">Learning</span><span class="sample-tag">Sample</span></div>
+              <h3>Learned a new language</h3>
+              <p>e.g. "Completed a 30-day JavaScript challenge" – link to your progress.</p>
+              <div class="achievement-footer"><time>Month Year</time><a href="#" class="link-arrow" data-placeholder-link>Progress →</a></div>
+            </div>
+          </article>
+
+          <!-- 6. Leadership & community -->
+          <article class="achievement-card reveal" data-category="leadership">
+            <div class="proof" role="img" aria-label="Placeholder for event photo"><span>🤝</span><small>Event photo</small></div>
+            <div class="achievement-body">
+              <div class="achievement-meta"><span class="cat cat-leadership">Leadership</span><span class="sample-tag">Sample</span></div>
+              <h3>Organised / volunteered at a tech event</h3>
+              <p>Name the event, what you were responsible for and how many people took part.</p>
+              <div class="achievement-footer"><time>Month Year</time><a href="#" class="link-arrow" data-placeholder-link>Details →</a></div>
+            </div>
+          </article>
+
+          <article class="achievement-card reveal" data-category="leadership">
+            <div class="proof" role="img" aria-label="Placeholder for peer-learning session photo"><span>🧑‍🏫</span><small>Photo</small></div>
+            <div class="achievement-body">
+              <div class="achievement-meta"><span class="cat cat-leadership">Leadership</span><span class="sample-tag">Sample</span></div>
+              <h3>Peer-learning session</h3>
+              <p>e.g. "Taught a Git basics session to __ classmates".</p>
+              <div class="achievement-footer"><time>Month Year</time><a href="#" class="link-arrow" data-placeholder-link>Details →</a></div>
+            </div>
+          </article>
+        </div>
+
+        <p class="empty-msg" id="achievementEmpty" hidden>No achievements in this category yet – add your first one!</p>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         PROJECTS
+         HOW TO EDIT: each project is one <article class="project-card">.
+         - data-tech decides which filter it appears under (web or python).
+         - Replace href="#" on the buttons with your GitHub repo / live link.
+         ===================================================== -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-tag">05 · Projects</p>
+          <h2 class="section-title">Things I've built (and am building)</h2>
+          <p class="section-desc">Starter projects that taught me the fundamentals. Status labels are honest – update them as you go.</p>
+        </div>
+
+        <div class="filter-bar reveal" role="group" aria-label="Filter projects by technology" id="projectFilters">
+          <button class="filter-btn active" data-filter="all" aria-pressed="true">All</button>
+          <button class="filter-btn" data-filter="web" aria-pressed="false">Web (HTML/CSS/JS)</button>
+          <button class="filter-btn" data-filter="python" aria-pressed="false">Python</button>
+        </div>
+
+        <div class="project-grid" id="projectGrid">
+          <article class="project-card reveal" data-tech="web">
+            <div class="project-preview p1" aria-hidden="true"><span>&lt;portfolio/&gt;</span></div>
+            <div class="project-body">
+              <span class="status status-done">Completed</span>
+              <h3>Personal Portfolio Website</h3>
+              <p>This site – a responsive portfolio with dark/light mode, animations and form validation.</p>
+              <ul class="tech-tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+              <div class="project-links">
+                <a href="#" class="btn btn-small btn-ghost" data-placeholder-link>GitHub</a>
+                <a href="#home" class="btn btn-small btn-primary">Live Demo</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-tech="web">
+            <div class="project-preview p2" aria-hidden="true"><span>7 + 3 = 10</span></div>
+            <div class="project-body">
+              <span class="status status-progress">Sample</span>
+              <h3>Simple Calculator</h3>
+              <p>A clean calculator with keyboard support and basic error handling for divide-by-zero.</p>
+              <ul class="tech-tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+              <div class="project-links">
+                <a href="#" class="btn btn-small btn-ghost" data-placeholder-link>GitHub</a>
+                <a href="#" class="btn btn-small btn-primary" data-placeholder-link>Live Demo</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-tech="python">
+            <div class="project-preview p3" aria-hidden="true"><span>students.db</span></div>
+            <div class="project-body">
+              <span class="status status-progress">Sample</span>
+              <h3>Student Record Management System</h3>
+              <p>Menu-driven program to add, search, update and delete student records stored in a file.</p>
+              <ul class="tech-tags"><li>Python</li><li>File I/O</li></ul>
+              <div class="project-links">
+                <a href="#" class="btn btn-small btn-ghost" data-placeholder-link>GitHub</a>
+                <a href="#" class="btn btn-small btn-primary" data-placeholder-link>Live Demo</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-tech="web">
+            <div class="project-preview p4" aria-hidden="true"><span>☑ To-Do</span></div>
+            <div class="project-body">
+              <span class="status status-progress">Sample</span>
+              <h3>To-Do List Application</h3>
+              <p>Add, complete and delete tasks; tasks are saved in the browser with localStorage.</p>
+              <ul class="tech-tags"><li>JavaScript</li><li>localStorage</li></ul>
+              <div class="project-links">
+                <a href="#" class="btn btn-small btn-ghost" data-placeholder-link>GitHub</a>
+                <a href="#" class="btn btn-small btn-primary" data-placeholder-link>Live Demo</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-tech="python">
+            <div class="project-preview p5" aria-hidden="true"><span>SELECT * FROM books</span></div>
+            <div class="project-body">
+              <span class="status status-idea">Planned</span>
+              <h3>Library Management System</h3>
+              <p>Issue and return books, track due dates and fines with a MySQL database backend.</p>
+              <ul class="tech-tags"><li>Python</li><li>MySQL</li></ul>
+              <div class="project-links">
+                <a href="#" class="btn btn-small btn-ghost" data-placeholder-link>GitHub</a>
+                <a href="#" class="btn btn-small btn-primary" data-placeholder-link>Live Demo</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-tech="python">
+            <div class="project-preview p6" aria-hidden="true"><span>guess: 42?</span></div>
+            <div class="project-body">
+              <span class="status status-progress">Sample</span>
+              <h3>Number Guessing Game</h3>
+              <p>Command-line game with difficulty levels, attempt counter and "higher / lower" hints.</p>
+              <ul class="tech-tags"><li>Python</li><li>random</li></ul>
+              <div class="project-links">
+                <a href="#" class="btn btn-small btn-ghost" data-placeholder-link>GitHub</a>
+                <a href="#" class="btn btn-small btn-primary" data-placeholder-link>Live Demo</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-tech="web">
+            <div class="project-preview p7" aria-hidden="true"><span>X · O · X</span></div>
+            <div class="project-body">
+              <span class="status status-progress">Sample</span>
+              <h3>Tic-Tac-Toe Game</h3>
+              <p>Two-player browser game with win detection, score tracking and a restart button.</p>
+              <ul class="tech-tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+              <div class="project-links">
+                <a href="#" class="btn btn-small btn-ghost" data-placeholder-link>GitHub</a>
+                <a href="#" class="btn btn-small btn-primary" data-placeholder-link>Live Demo</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         CERTIFICATIONS
+         HOW TO EDIT: set data-title, data-issuer, data-date and
+         data-img (path to your certificate image, e.g. images/cert-python.jpg).
+         The "View Certificate" button opens a preview using these values.
+         ===================================================== -->
+    <section class="section section-alt" id="certifications">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-tag">06 · Certifications</p>
+          <h2 class="section-title">Certificates &amp; courses</h2>
+          <p class="section-desc">Placeholders – replace with certificates you have actually earned.</p>
+        </div>
+
+        <div class="cert-grid">
+          <article class="cert-card reveal" data-title="Programming Fundamentals Certificate" data-issuer="Issuing organization" data-date="Month Year" data-img="">
+            <div class="cert-icon" aria-hidden="true">{ }</div>
+            <span class="sample-tag">Sample</span>
+            <h3>Programming Fundamentals</h3>
+            <p class="cert-issuer">Issuing organization</p>
+            <p class="cert-date">Completed: Month Year</p>
+            <button class="btn btn-small btn-ghost view-cert">View Certificate</button>
+          </article>
+
+          <article class="cert-card reveal" data-title="Python Certification" data-issuer="e.g. NPTEL / Coursera / HackerRank" data-date="Month Year" data-img="">
+            <div class="cert-icon" aria-hidden="true">Py</div>
+            <span class="sample-tag">Sample</span>
+            <h3>Python Certification</h3>
+            <p class="cert-issuer">e.g. NPTEL / Coursera / HackerRank</p>
+            <p class="cert-date">Completed: Month Year</p>
+            <button class="btn btn-small btn-ghost view-cert">View Certificate</button>
+          </article>
+
+          <article class="cert-card reveal" data-title="Web Development Certification" data-issuer="Issuing organization" data-date="Month Year" data-img="">
+            <div class="cert-icon" aria-hidden="true">&lt;/&gt;</div>
+            <span class="sample-tag">Sample</span>
+            <h3>Web Development</h3>
+            <p class="cert-issuer">Issuing organization</p>
+            <p class="cert-date">Completed: Month Year</p>
+            <button class="btn btn-small btn-ghost view-cert">View Certificate</button>
+          </article>
+
+          <article class="cert-card reveal" data-title="Database / SQL Certification" data-issuer="Issuing organization" data-date="Month Year" data-img="">
+            <div class="cert-icon" aria-hidden="true">SQL</div>
+            <span class="sample-tag">Sample</span>
+            <h3>Database / SQL</h3>
+            <p class="cert-issuer">Issuing organization</p>
+            <p class="cert-date">Completed: Month Year</p>
+            <button class="btn btn-small btn-ghost view-cert">View Certificate</button>
+          </article>
+
+          <article class="cert-card reveal" data-title="Technical Workshop Certificate" data-issuer="Department / Club name" data-date="Month Year" data-img="">
+            <div class="cert-icon" aria-hidden="true">⚙</div>
+            <span class="sample-tag">Sample</span>
+            <h3>Technical Workshop</h3>
+            <p class="cert-issuer">Department / Club name</p>
+            <p class="cert-date">Completed: Month Year</p>
+            <button class="btn btn-small btn-ghost view-cert">View Certificate</button>
+          </article>
+
+          <article class="cert-card reveal" data-title="Online Course Completion" data-issuer="Platform name" data-date="Month Year" data-img="">
+            <div class="cert-icon" aria-hidden="true">✓</div>
+            <span class="sample-tag">Sample</span>
+            <h3>Online Course Completion</h3>
+            <p class="cert-issuer">Platform name</p>
+            <p class="cert-date">Completed: Month Year</p>
+            <button class="btn btn-small btn-ghost view-cert">View Certificate</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         WORKSHOPS & EXTRACURRICULAR ACTIVITIES (timeline)
+         Add newest entries at the top.
+         ===================================================== -->
+    <section class="section" id="activities">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-tag">07 · Activities</p>
+          <h2 class="section-title">Workshops, events &amp; community</h2>
+          <p class="section-desc">Sample entries – keep the ones that apply, fill in real names and dates.</p>
+        </div>
+
+        <ol class="timeline">
+          <li class="timeline-item reveal">
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <div class="timeline-card">
+              <span class="timeline-date">Month Year</span>
+              <span class="activity-type">Hackathon</span>
+              <h3>Hackathon name</h3>
+              <p>What you built or organised, and what you learned from it.</p>
+            </div>
+          </li>
+          <li class="timeline-item reveal">
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <div class="timeline-card">
+              <span class="timeline-date">Month Year</span>
+              <span class="activity-type">Workshop</span>
+              <h3>College workshop on a topic</h3>
+              <p>e.g. "Hands-on workshop on Git and GitHub conducted by the CS department".</p>
+            </div>
+          </li>
+          <li class="timeline-item reveal">
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <div class="timeline-card">
+              <span class="timeline-date">Month Year</span>
+              <span class="activity-type">Seminar</span>
+              <h3>Technical seminar</h3>
+              <p>Speaker / topic – one line on your key takeaway.</p>
+            </div>
+          </li>
+          <li class="timeline-item reveal">
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <div class="timeline-card">
+              <span class="timeline-date">Month Year</span>
+              <span class="activity-type">Tech Fest</span>
+              <h3>Tech fest / department activity</h3>
+              <p>Events you took part in or helped run.</p>
+            </div>
+          </li>
+          <li class="timeline-item reveal">
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <div class="timeline-card">
+              <span class="timeline-date">Month Year</span>
+              <span class="activity-type">Bootcamp</span>
+              <h3>Coding bootcamp</h3>
+              <p>Duration, topics covered and the project you finished.</p>
+            </div>
+          </li>
+          <li class="timeline-item reveal">
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <div class="timeline-card">
+              <span class="timeline-date">Month Year</span>
+              <span class="activity-type">Volunteering</span>
+              <h3>Volunteering &amp; peer learning</h3>
+              <p>e.g. volunteering at a college event or running a study group for classmates.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         CONTACT
+         ===================================================== -->
+    <section class="section section-alt" id="contact">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-tag">08 · Contact</p>
+          <h2 class="section-title">Let's connect</h2>
+          <p class="section-desc">Questions, collaboration ideas or internship opportunities – I'd love to hear from you.</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info reveal">
+            <!-- EDIT: replace with your real details -->
+            <a class="contact-item" href="mailto:your.email@example.com">
+              <span class="contact-icon" aria-hidden="true">✉</span>
+              <span><small>Email</small>your.email@example.com</span>
+            </a>
+            <a class="contact-item" href="https://www.linkedin.com/in/your-username" target="_blank" rel="noopener">
+              <span class="contact-icon" aria-hidden="true">in</span>
+              <span><small>LinkedIn</small>linkedin.com/in/your-username</span>
+            </a>
+            <a class="contact-item" href="https://github.com/your-username" target="_blank" rel="noopener">
+              <span class="contact-icon" aria-hidden="true">⌥</span>
+              <span><small>GitHub</small>github.com/your-username</span>
+            </a>
+            <div class="contact-item">
+              <span class="contact-icon" aria-hidden="true">⌖</span>
+              <span><small>Location</small>Kochi, Kerala, India</span>
+            </div>
+          </div>
+
+          <!-- Contact form: validated with JavaScript.
+               There is no server, so a valid form opens the visitor's email app
+               with the message filled in (see js/script.js). -->
+          <form class="contact-form reveal" id="contactForm" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" placeholder="Your name" autocomplete="name">
+                <small class="error-msg" aria-live="polite"></small>
+              </div>
+              <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="you@example.com" autocomplete="email">
+                <small class="error-msg" aria-live="polite"></small>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" name="subject" placeholder="What's this about?">
+              <small class="error-msg" aria-live="polite"></small>
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" placeholder="Write your message…"></textarea>
+              <small class="error-msg" aria-live="polite"></small>
+            </div>
+            <button type="submit" class="btn btn-primary btn-block">Send Message</button>
+            <p class="form-status" id="formStatus" role="status"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =====================================================
+       FOOTER
+       ===================================================== -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Roshen Geo Philip · Built from scratch with HTML, CSS &amp; JavaScript.</p>
+      <a href="#home" class="footer-top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <!-- Back-to-top floating button -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+
+  <!-- Certificate preview modal (filled in by JavaScript) -->
+  <div class="modal" id="certModal" hidden>
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" data-close aria-label="Close preview">×</button>
+      <div class="modal-image" id="modalImage"></div>
+      <h3 id="modalTitle">Certificate</h3>
+      <p class="modal-meta" id="modalMeta"></p>
+    </div>
+  </div>
+
+  <!-- Small toast message (used for placeholder links) -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
